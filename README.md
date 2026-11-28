@@ -41,7 +41,6 @@ class SergioEduardo:
 - 🔐 **Cybersecurity & Hardening:** Foco em análise de vulnerabilidades, segurança em Linux, redes e resolução de labs práticos no Hack The Box.
 - 🤖 **IA & Large Language Models (LLMs):** Desenvolvimento de aplicações com PyTorch, RAG (Retrieval-Augmented Generation) e realização de estudos sobre segurança de LLMs.
 - ⚡ **Hardware & IoT Security:** Background em Eletroeletrônica (SENAI) aplicado à integração de firmware, ESP32, Raspberry Pi e segurança em sistemas embarcados.
-- 🔍 Pesquisa & Análise: Curioso por entender como os sistemas funcionam por baixo dos panos, explorando arquiteturas de IA, engenharia reversa e segurança.
 - 💬 **Networking & Colaboração:** Sempre aberto a aprender sobre LLM Security, Blue/Red Teaming e novos desafios em Engenharia.
 
 ---
@@ -75,7 +74,6 @@ class SergioEduardo:
 <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=gnometerminal&logoColor=white" />
 <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
 <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" />
-<img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black" />
 
 ### 🤖 IA & Dados
 <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
@@ -134,9 +132,9 @@ class SergioEduardo:
 | Área | O que estou estudando | Status |
 |------|----------------------|--------|
 |🔐 Cybersecurity | Pentest, análise de vulnerabilidades, Linux | 🟢 Em andamento |
-| 🤖 IA & LLMs | Arquiteturas RAG, IA Generativa & segurança em LLMs (OWASP Top 10 for LLMs) | 🟢 Em andamento |
+| 🤖 IA & LLMs | Arquiteturas RAG, Fundamentos de Ciência de Dados com Python e Probabilidade | 🟢 Em andamento |
 | ☁️ Cloud & DevOps | Fundamentos de Azure, containerização com Docker & integração CI/CD | 🟡 Explorando |
-| ⚡ Hardware & IoT | Comunicação de protocolos de rede em sistemas embarcados (ESP32 / Raspberry Pi) | 🟢 Em andamento |
+| ⚡ Hardware & IoT | Montagem de circuitos digitais e analógicos com placas PCB | 🟢 Em andamento |
 | 🎓 Graduação | Engenharia da Computação — UNISAL | 📅 Conclusão em 2027 |
 
 ---
