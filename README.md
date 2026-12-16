@@ -37,14 +37,6 @@ class SergioEduardo:
     def objetivo(self):
         return "Aprimorar conhecimentos e ganhar experiência prática em tecnologia."
 ```
-
-- 🔐 **Cybersecurity & Hardening:** Foco em análise de vulnerabilidades, segurança em Linux, redes e resolução de labs práticos no Hack The Box.
-- 🤖 **IA & Large Language Models (LLMs):** Desenvolvimento de aplicações com PyTorch, RAG (Retrieval-Augmented Generation) e realização de estudos sobre segurança de LLMs.
-- ⚡ **Hardware & IoT Security:** Background em Eletroeletrônica (SENAI) aplicado à integração de firmware, ESP32, Raspberry Pi e segurança em sistemas embarcados.
-- 💬 **Networking & Colaboração:** Sempre aberto a aprender sobre LLM Security, Blue/Red Teaming e novos desafios em Engenharia.
-
----
-
 ## 🛠️ Tecnologias & Ferramentas
 
 <div align="center">
@@ -124,18 +116,6 @@ class SergioEduardo:
 </picture>
 
 </div>
-
----
-
-## 🎯 Roadmap atual
-
-| Área | O que estou estudando | Status |
-|------|----------------------|--------|
-|🔐 Cybersecurity | Pentest, análise de vulnerabilidades, Linux | 🟢 Em andamento |
-| 🤖 IA & LLMs | Arquiteturas RAG, Fundamentos de Ciência de Dados com Python e Probabilidade | 🟢 Em andamento |
-| ☁️ Cloud & DevOps | Fundamentos de Azure, containerização com Docker & integração CI/CD | 🟡 Explorando |
-| ⚡ Hardware & IoT | Montagem de circuitos digitais e analógicos com placas PCB | 🟢 Em andamento |
-| 🎓 Graduação | Engenharia da Computação — UNISAL | 📅 Conclusão em 2027 |
 
 ---
 
