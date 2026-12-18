@@ -1,8 +1,12 @@
-![Sérgio Eduardo — Computer Engineering, Applied AI and Software Development](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=S%C3%A9rgio%20Eduardo&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Applied%20AI%20%7C%20Software%20Development&descAlignY=60&descSize=15)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:203a43,100:2c5364&amp;height=180&amp;section=header&amp;text=S%C3%A9rgio%20Eduardo&amp;fontSize=45&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Computer%20Engineering%20%7C%20Applied%20AI%20%7C%20Software%20Development&amp;descAlignY=60&amp;descSize=15" alt="Sérgio Eduardo — Computer Engineering, Applied AI and Software Development" width="100%" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergioeduardojr)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/SergioJr06)
-[![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SergioJr06?tab=repositories)
+<p align="center">
+  <a href="https://www.linkedin.com/in/sergioeduardojr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://huggingface.co/SergioJr06"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" /></a>
+  <a href="https://github.com/SergioJr06?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+</p>
 
 ## About me
 
@@ -17,7 +21,9 @@ My background includes freelance software development, industrial automation, an
 
 ## Technical skills
 
-![Technical skills](https://skillicons.dev/icons?i=python,cs,c,java,dotnet,fastapi,pytorch,opencv,postgres,mysql,docker,linux,git,github,arduino,raspberrypi&theme=dark&perline=8)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cs,c,java,dotnet,fastapi,pytorch,opencv,postgres,mysql,docker,linux,git,github,arduino,raspberrypi&amp;theme=dark&amp;perline=8" alt="Technical skills" />
+</p>
 
 | Area | Technologies |
 |---|---|
@@ -97,6 +103,10 @@ Academic software engineering project focused on a management system for a trans
 - English — Intermediate
 - Spanish — Basic
 
-![GitHub contribution streak](https://streak-stats.demolab.com?user=SergioJr06&theme=tokyonight&hide_border=true&border_radius=10)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SergioJr06&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=10" alt="GitHub contribution streak" />
+</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2c5364,50:203a43,100:0f2027&amp;height=100&amp;section=footer" alt="Footer" width="100%" />
+</p>
