@@ -1,139 +1,138 @@
-<div align="center">
+&lt;div align="center"&gt;
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=S%C3%A9rgio%20Eduardo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20%7C%20Cybersecurity%20%7C%20AI&descAlignY=55&descSize=16" width="100%" />
+&lt;img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=S%C3%A9rgio%20Eduardo&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Applied%20AI%20%7C%20Software%20Development&descAlignY=60&descSize=15" width="100%" /&gt;
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o;Focado+em+Cybersecurity;Criando+projetos+com+IA+e+Python;Curioso+por+natureza%2C+sempre+aprendendo" alt="Typing SVG" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergioeduardojr)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/SergioJr06)
+[![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SergioJr06?tab=repositories)
 
-<br>
+&lt;!-- Enable after checking the public Lattes profile and its privacy settings:
+[Currículo Lattes](https://lattes.cnpq.br/1790149801775212)
+--&gt;
 
-<a href="https://www.linkedin.com/in/sergioeduardojr" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:sergioepfjr@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://github.com/SergioJr06?tab=repositories">
-  <img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=SergioJr06&style=for-the-badge&color=00E5FF&label=VISITANTES" alt="Profile views" />
+&lt;/div&gt;
 
-</div>
+## About me
 
----
+I'm a Computer Engineering undergraduate at UNISAL, expected to graduate in 2027, with vocational training in Electrical and Electronic Maintenance at SENAI.
 
-## 👋 Sobre mim
+My background includes freelance software development, industrial automation, and the development of academic and independent technology projects.
 
-```python
-class SergioEduardo:
-    def __init__(self):
-        self.nome        = "Sérgio Eduardo Pereira Fonseca Júnior"
-        self.local       = "Cruzeiro, São Paulo — Brasil 🇧🇷"
-        self.graduacao   = "Engenharia da Computação — UNISAL (2024–2027)"
-        self.tecnico     = "Eletroeletrônica — SENAI São Paulo (2025–2026)"
-        self.trabalho    = "Aprendiz de Eletroeletrônica @ Iochpe-Maxion S.A."
-        self.foco        = ["Cybersecurity", "AI Security & LLM Engineering (RAG, PyTorch)"]
-        self.idiomas     = ["Português (nativo)", "Inglês (intermediário)", "Espanhol (básico)"]
+I am particularly interested in applied artificial intelligence, backend development, information security, and embedded systems.
 
-    def objetivo(self):
-        return "Aprimorar conhecimentos e ganhar experiência prática em tecnologia."
-```
-## 🛠️ Tecnologias & Ferramentas
+## Education
 
-<div align="center">
+- **Computer Engineering** — UNISAL (2024–2027, expected)
+- **Electrical and Electronic Maintenance — Industrial Apprenticeship** — SENAI (2025–2026)
 
-### 💻 Linguagens
-<img src="https://skillicons.dev/icons?i=python,java,c,bash&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+## Technical skills
 
-### 🗄️ Banco de Dados
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/SAP%20ERP-0FAAFF?style=flat-square&logo=sap&logoColor=white" />
+| Area | Technologies |
+|---|---|
+| Programming | Python, C#, C, Java, SQL, VBA |
+| Artificial Intelligence | PyTorch, YOLOv8, OpenCV, RAG, Ollama, ChromaDB |
+| Backend Development | FastAPI, ASP.NET Core, REST APIs, Entity Framework Core |
+| Databases | PostgreSQL, MySQL, SQLite |
+| Development Tools | Git, GitHub, Docker, pytest, Linux |
+| Embedded Systems | ESP32, Arduino, Raspberry Pi |
+| Data Analysis | Pandas, NumPy, Streamlit |
 
-### ☁️ Cloud & Infraestrutura
-<img src="https://skillicons.dev/icons?i=azure,linux,docker,vscode&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white" />
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+&lt;div align="center"&gt;
 
-### 🔐 Cybersecurity & Redes
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=gnometerminal&logoColor=white" />
-<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" />
+&lt;img src="https://skillicons.dev/icons?i=python,cs,c,java,dotnet,fastapi,pytorch,opencv,postgres,mysql,docker,linux,git,github,arduino,raspberrypi&theme=dark&perline=8" alt="Technical skills" /&gt;
 
-### 🤖 IA & Dados
-<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+&lt;/div&gt;
 
-### 🔧 Hardware & Embarcados
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Eletr%C3%B4nica%20Digital-FFB300?style=flat-square&logo=circuitverse&logoColor=black" />
-<img src="https://img.shields.io/badge/Eletr%C3%B4nica%20Anal%C3%B3gica-FF6F00?style=flat-square&logo=riscv&logoColor=white" />
+## Featured projects
 
-### ⚙️ Ferramentas
-<img src="https://skillicons.dev/icons?i=git,github,figma&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+### SafeGuard IA
 
-</div>
+Computer vision system for monitoring personal protective equipment (PPE) compliance in industrial environments.
 
----
+I created the original project, which was later resumed and enhanced through an academic team project, incorporating a C# application, database integration, and additional monitoring features.
 
-## 📌 Projetos em destaque
+**Technologies:** Python, YOLOv8, PyTorch, OpenCV, ASP.NET Core, PostgreSQL, Docker.
 
-| Projeto | Do que se trata | Stack |
-|---------|-----------------|-------|
-| **[SafeGuardIA](https://github.com/SergioJr06/SafeGuardIA)** | Projeto unindo segurança do trabalho (NR-6) e inteligência artificial | `Python` `AI` |
-| **[RAG Seguro & LLMs](https://github.com/SergioJr06/rag-seguro-docs.git)** | API que responde perguntas sobre documentos de segurança de LLMs | `Python` |
-| **[Sistema_de_Monitoramento_de_Drenagem_com_ESP32](https://github.com/SergioJr06/Sistema_de_Monitoramento_de_Drenagem_com_ESP32.git)** | Sistema inteligente de monitoramento em tempo real aplicado à drenagem urbana, desenvolvido com Streamlit + ESP32 IoT. | `Python` `C++` `Streamlit` |
-| **[Projeto_Integrador_C_Sharp_e_IA](https://github.com/SergioJr06/Projeto_Integrador_C_Sharp_e_IA)** | Projeto integrador combinando C# e inteligência artificial | `C#` `Python` |
-| **[ChordStore-FullStack](https://github.com/SergioJr06/ChordStore-FullStack.git)** | Projeto acadêmico FullStack para loja fictícia de instrumentos musicais| `C#` `TypeScript` `CSS` |
-| **[ProjetoEngSoft_Transportadora](https://github.com/SergioJr06/ProjetoEngSoft_Transportadora)** | Sistema de gestão para transportadora — Engenharia de Software | `Java` |
+**Recognition:** First place overall at SENAI's I-Tech Technology Fair, 2026.
 
----
+- [Original project](https://github.com/SergioJr06/SafeGuardIA)
+- [Enhanced academic project](https://github.com/SergioJr06/Projeto_Integrador_C_Sharp_e_IA)
 
-## 📊 GitHub Stats
+### RAG Seguro Docs
 
-<div align="center">
+A Retrieval-Augmented Generation (RAG) system for answering questions about LLM security documentation, using semantic retrieval and source attribution.
 
-<img src="https://streak-stats.demolab.com?user=SergioJr06&theme=tokyonight&hide_border=true&border_radius=10" />
+The project includes an API, local language models, automated testing, and an initial evaluation of document retrieval quality.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SergioJr06/SergioJr06/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SergioJr06/SergioJr06/output/snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/SergioJr06/SergioJr06/output/snake.svg" />
-</picture>
+**Technologies:** Python, FastAPI, ChromaDB, Sentence Transformers, Ollama, pytest, Docker.
 
-</div>
+[View repository](https://github.com/SergioJr06/rag-seguro-docs)
 
----
+### ChordStore
 
-## 📫 Vamos conversar
+Academic e-commerce platform for musical instruments.
 
-<div align="center">
+My contribution focuses on backend development, including REST APIs, JWT authentication, relational databases, inventory management, and administrative functionality.
 
-<a href="https://www.linkedin.com/in/sergioeduardojr" target="_blank">
-  <img src="https://img.shields.io/badge/Me%20chame%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:sergioepfjr@gmail.com">
-  <img src="https://img.shields.io/badge/sergioepfjr@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+**Technologies:** C#, ASP.NET Core, MySQL, Entity Framework Core, JWT, React.
 
-<br><br>
+[View repository](https://github.com/SergioJr06/ChordStore-FullStack)
 
-> *"A curiosidade é o começo de todo código que vale a pena escrever."*
+### ESP32 Urban Drainage Monitoring System
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+IoT-based monitoring system designed to collect and visualize real-time data related to urban drainage infrastructure.
 
-</div>
+**Technologies:** ESP32, C++, Python, Streamlit.
+
+[View repository](https://github.com/SergioJr06/Sistema_de_Monitoramento_de_Drenagem_com_ESP32)
+
+### Salzinho
+
+Interactive educational robot designed to explore embedded systems, robotics, and human-robot interaction.
+
+Presented at the 3rd Young Scientists Meeting at INPE in 2025 and at schools in the region.
+
+**Technologies:** Python, Raspberry Pi, ESP32, TCP/IP sockets, Bluetooth.
+
+### Transportation Management System
+
+Academic software engineering project focused on developing a management system for a transportation company.
+
+**Technologies:** Java.
+
+[View repository](https://github.com/SergioJr06/ProjetoEngSoft_Transportadora)
+
+## Awards and recognition
+
+| Award | Year |
+|---|---|
+| First Place Overall — SENAI I-Tech Technology Fair (SafeGuard IA) | 2026 |
+| Honorable Mention — 3rd Phase Zero of the SBC Programming Marathon | 2024 |
+
+## Selected courses
+
+- **Fundamentals of Generative Artificial Intelligence — Google Cloud** — SENAI, 2026
+- **Santander Cybersecurity Bootcamp #2** — Santander / DIO, 2025
+- **Ethics in Artificial Intelligence** — SENAI, 2025
+
+## Research interests
+
+- Applied Artificial Intelligence
+- Machine Learning and Computer Vision
+- Retrieval-Augmented Generation
+- Information Security and AI Security
+- Software Engineering
+
+## Languages
+
+- Portuguese — Native
+- English — Intermediate
+- Spanish — Basic
+
+&lt;div align="center"&gt;
+
+&lt;img src="https://streak-stats.demolab.com?user=SergioJr06&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak" /&gt;
+
+&lt;img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" /&gt;
+
+&lt;/div&gt;
