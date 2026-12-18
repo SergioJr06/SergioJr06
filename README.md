@@ -25,6 +25,7 @@ My background includes freelance software development, industrial automation, an
   <img src="https://skillicons.dev/icons?i=python,cs,c,java,dotnet,fastapi,pytorch,opencv,postgres,mysql,docker,linux,git,github,arduino,raspberrypi&amp;theme=dark&amp;perline=8" alt="Technical skills" />
 </p>
 
+<p align="center">
 | Area | Technologies |
 |---|---|
 | Programming | Python, C#, C, Java, SQL, VBA |
@@ -34,6 +35,7 @@ My background includes freelance software development, industrial automation, an
 | Development Tools | Git, GitHub, Docker, pytest, Linux |
 | Embedded Systems | ESP32, Arduino, Raspberry Pi |
 | Data Analysis | Pandas, NumPy, Streamlit |
+</p>
 
 ## Featured projects
 
