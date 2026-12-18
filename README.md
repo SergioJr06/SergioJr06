@@ -1,4 +1,3 @@
-[README (4).md](https://github.com/user-attachments/files/36566246/README.4.md)
 ![Sérgio Eduardo — Computer Engineering, Applied AI and Software Development](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=S%C3%A9rgio%20Eduardo&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Applied%20AI%20%7C%20Software%20Development&descAlignY=60&descSize=15)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergioeduardojr)
