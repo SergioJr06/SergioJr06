@@ -44,7 +44,7 @@ Computer vision system for monitoring personal protective equipment (PPE) compli
 **Stack:** Python, YOLOv8, PyTorch, OpenCV, ASP.NET Core, PostgreSQL, Docker.
 
 - [Original project](https://github.com/SergioJr06/SafeGuardIA)
-- [Enhanced academic project](https://github.com/SergioJr06/Projeto_Integrador_C_Sharp_e_IA)
+- [Enhanced academic project](https://github.com/SergioJr06/SafeGuard_IA_Plus)
 
 ### [RAG Seguro Docs](https://github.com/SergioJr06/rag-seguro-docs)
 
